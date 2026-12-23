@@ -34,10 +34,7 @@ const volumeDecimalPlaces = 3;
  * @returns {boolean} True when the strength is supported.
  */
 function isSupportedStrength(strength) {
-  return Object.prototype.hasOwnProperty.call(
-    mixProportionsByStrength,
-    strength,
-  );
+  return Object.hasOwn(mixProportionsByStrength, strength);
 }
 
 /**

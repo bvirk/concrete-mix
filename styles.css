@@ -1,0 +1,144 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  background: #f5f6f8;
+  color: #1f2933;
+}
+
+.mix-calculator {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #d6dbe1;
+  border-radius: 0.5rem;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.instructions {
+  margin: 0 0 1rem;
+  color: #52606d;
+  font-size: 0.9rem;
+}
+
+kbd {
+  padding: 0.1rem 0.35rem;
+  border: 1px solid #bcccdc;
+  border-radius: 0.25rem;
+  background: #f0f4f8;
+  font-family: inherit;
+  font-size: 0.85em;
+}
+
+.volumes-grid {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.volumes-grid th,
+.volumes-grid td {
+  border: 1px solid #9aa5b1;
+  padding: 0.6rem 0.75rem;
+  text-align: right;
+}
+
+.volumes-grid th {
+  background: #e4e7eb;
+  font-weight: 600;
+}
+
+.volumes-grid td {
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+.volumes-grid td:hover {
+  background: #f0f4f8;
+}
+
+.volumes-grid td.selected {
+  outline: 2px solid #2563eb;
+  outline-offset: -2px;
+  background: #e0ecff;
+}
+
+.cell-editor {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.15rem 0.25rem;
+  border: 1px solid #2563eb;
+  border-radius: 0.2rem;
+  font: inherit;
+  text-align: right;
+}
+
+.strength-section {
+  margin-top: 1.5rem;
+}
+
+.strength-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.strength-option {
+  padding: 0.3rem 0.85rem;
+  border: 1px solid #9aa5b1;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #1f2933;
+  font: inherit;
+  cursor: pointer;
+}
+
+.strength-option:hover {
+  background: #f0f4f8;
+}
+
+.strength-option.active {
+  border-color: #1d4ed8;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.strength-connector {
+  color: #7b8794;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  user-select: none;
+}
+
+.note {
+  margin: 1.5rem 0 0;
+  color: #52606d;
+  font-size: 0.85rem;
+}
+
+.status {
+  min-height: 1.4em;
+  margin: 0.75rem 0 0;
+  color: #1d4ed8;
+  font-size: 0.9rem;
+}
+
+.status.error {
+  color: #b91c1c;
+}

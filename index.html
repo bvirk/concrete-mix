@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concrete Mix Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body>
+  <main class="mix-calculator" aria-labelledby="page-title">
+    <h1 id="page-title">Concrete Mix Calculator</h1>
+
+    <p class="instructions">
+      Click a volume cell and press <kbd>F2</kbd> to edit it, <kbd>Enter</kbd> to
+      apply the new value, or <kbd>Esc</kbd> to cancel.
+    </p>
+
+    <table class="volumes-grid" aria-label="Concrete ingredient volumes">
+      <thead>
+        <tr>
+          <th scope="col">cement</th>
+          <th scope="col">stone</th>
+          <th scope="col">sand</th>
+          <th scope="col">water</th>
+          <th scope="col">total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-cell="cement" tabindex="0">0.000</td>
+          <td data-cell="stone" tabindex="0">0.000</td>
+          <td data-cell="sand" tabindex="0">0.000</td>
+          <td data-cell="water" tabindex="0">0.000</td>
+          <td data-cell="total" tabindex="0">0.000</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <section class="strength-section" aria-labelledby="strength-heading">
+      <h2 id="strength-heading">Strength (MPa)</h2>
+      <div class="strength-line" role="group" aria-label="Choose concrete strength">
+        <button type="button" class="strength-option" data-strength="8">8</button>
+        <span class="strength-connector" aria-hidden="true">---</span>
+        <button type="button" class="strength-option" data-strength="12">12</button>
+        <span class="strength-connector" aria-hidden="true">---</span>
+        <button type="button" class="strength-option" data-strength="20">20</button>
+        <span class="strength-connector" aria-hidden="true">---</span>
+        <button type="button" class="strength-option" data-strength="25">25</button>
+        <span class="strength-connector" aria-hidden="true">---</span>
+        <button type="button" class="strength-option" data-strength="35">35</button>
+        <span class="strength-connector" aria-hidden="true">---</span>
+        <button type="button" class="strength-option" data-strength="40">40</button>
+      </div>
+    </section>
+
+    <p class="note">
+      Ingredient volumes include a loose bulk factor of
+      <span id="bulk-factor">1.50</span>: mixing and compaction collapse the
+      ingredients into a smaller finished volume, so the ingredient volumes add
+      up to more than the total concrete volume.
+    </p>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
